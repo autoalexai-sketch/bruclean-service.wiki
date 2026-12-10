@@ -11,3 +11,4 @@
 | 10.12.2026 | Завершены аудит индексируемости и оптимизация discovery. | [PR #69](https://github.com/autoalexai-sketch/bruclean-service/pull/69) · [Приёмка](https://github.com/autoalexai-sketch/bruclean-service/issues/68) |
 | 10.12.2026 | Утверждена методология GEO. Сбор пилота завершён, методологическая приёмка остаётся открытой. | [PR #70](https://github.com/autoalexai-sketch/bruclean-service/pull/70) · [Draft PR #71](https://github.com/autoalexai-sketch/bruclean-service/pull/71) |
 | 10.12.2026 | Stage 9 оставлен на паузе, публичная страница архива опубликована. | [[Digital Independence — Audit & Recovery Plan 2027]] |
+| 10.12.2026 | Владелец утвердил обязательную политику документирования v1.0. Подтверждённая ранняя история восстановлена по первичным материалам. | [Политика](Documentation-%26-Knowledge-Management-Policy) · [Исторический аудит](Historical-Documentation-Audit) |

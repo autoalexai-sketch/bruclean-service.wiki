@@ -20,5 +20,7 @@ Wiki хранит краткие решения, текущие статусы �
 | [Discovery and Indexability](Discovery-and-Indexability) | Аудит 4E.1 и оптимизация 4E.2. |
 | [GEO Benchmark](GEO-Benchmark) | Методика, статус 4F.2 и условия приёмки. |
 | [Decision Timeline](Decision-Timeline) | Подтверждённые решения, даты и первичные ссылки. |
+| [Documentation & Knowledge Management Policy](Documentation-%26-Knowledge-Management-Policy) | Обязательная политика v1.0 и Definition of Done. |
+| [Historical Documentation Audit](Historical-Documentation-Audit) | Проверяемая история проекта, восстановленные решения и оставшиеся пробелы. |
 | [Wiki Maintenance](Wiki-Maintenance) | Обязательное обновление Wiki при закрытии этапа. |
 | [[Digital Independence — Audit & Recovery Plan 2027]] | Исторический срез Stage 9 и план восстановления. |

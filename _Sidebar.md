@@ -7,6 +7,8 @@
 - [Discovery и индексируемость](Discovery-and-Indexability)
 - [GEO Benchmark](GEO-Benchmark)
 - [Хронология решений](Decision-Timeline)
+- [Обязательная политика документации](Documentation-%26-Knowledge-Management-Policy)
+- [Исторический аудит](Historical-Documentation-Audit)
 - [Правила обновления](Wiki-Maintenance)
 - [[Digital Independence — Audit & Recovery Plan 2027]]
 - [Roadmap #68](https://github.com/autoalexai-sketch/bruclean-service/issues/68)
