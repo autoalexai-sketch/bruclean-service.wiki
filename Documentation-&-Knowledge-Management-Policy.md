@@ -2,6 +2,14 @@
 
 **Version 1.0 · Effective 2026-12-10 · Owner-approved mandatory project rule.** Applies to all developers and AI agents. GitHub Wiki is the permanent central knowledge base for BRUCLEAN — AI-Ready Website 2027.
 
+## Приёмка внедрения — 11.12.2026
+
+**Documentation & Knowledge Management Policy v1.0 — COMPLETED AND ENFORCED.** Корневой AGENTS.md принят через squash merge. Обязательное обновление Wiki включено в Definition of Done всех этапов. [PR #72](https://github.com/autoalexai-sketch/bruclean-service/pull/72) · [AGENTS.md](https://github.com/autoalexai-sketch/bruclean-service/blob/8168d3e05937d65fce1b533ed0a5a039cc1eb6c2/AGENTS.md)
+
+- Новый SHA main — `8168d3e05937d65fce1b533ed0a5a039cc1eb6c2`. Единственный изменённый файл — AGENTS.md. Предрелизный CI успешен. [CI](https://github.com/autoalexai-sketch/bruclean-service/actions/runs/48666962782)
+- GitHub Pages deployment `8456762330` успешен для нового SHA. На публичном сайте 57 HTML-страниц и 11 рабочих файлов совпали побайтно с baseline `13115c8` при стандартной проверке TLS. Запросы к `/AGENTS.md`, `/AGENTS.html`, `/AGENTS` и `/AGENTS/` вернули 404. [GitHub Pages](https://github.com/autoalexai-sketch/bruclean-service/actions/runs/48668549828)
+- Все 11 страниц Wiki и переходы по общей навигации проверены публично. Stage 4F.2 остаётся PARTIAL — EVIDENCE VERIFICATION REQUIRED. Full GEO Benchmark не начат, Stage 9 — PAUSED. [Сверенный Roadmap #68](https://github.com/autoalexai-sketch/bruclean-service/issues/68)
+
 ## Что документировать
 
 Документируйте значимые работы, исследования, проверки, аудиты, эксперименты, результаты, ошибки, ограничения, технические и стратегические решения. Зафиксируйте положительные и отрицательные результаты, неудачные попытки и причины отказа от подхода. Укажите дату, статус, источники и открытый вопрос. При недостатке данных укажите, чего именно не хватает.
