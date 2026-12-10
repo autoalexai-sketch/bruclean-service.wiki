@@ -17,4 +17,4 @@
 | 4G; 5–8 | PENDING | Production Acceptance, AEO & SEO, AI Agent, WebMCP, Dashboard. [Roadmap](https://github.com/autoalexai-sketch/bruclean-service/issues/68) |
 | 9 — Digital Independence & CRM Infrastructure | PAUSED — DEFERRED UNTIL WEBSITE COMPLETION | [[Digital Independence — Audit & Recovery Plan 2027]] |
 
-Открытые PR #35, #36 и #48 — отдельные предложения по контенту и реализации. Они не входят в перечисленные релизы. PR #71 — черновик документации пилота и не означает его приёмку. [Открытые PR](https://github.com/autoalexai-sketch/bruclean-service/pulls?q=is%3Apr+is%3Aopen)
+Открытые PR #35 и #36 — отдельные предложения по контенту и реализации. Они не входят в перечисленные релизы. PR #48 (план публикаций на декабрь) закрыт 11.12.2026 без слияния: заменён [PR #59](https://github.com/autoalexai-sketch/bruclean-service/pull/59), через который план декабря попал в main. PR #71 — черновик документации пилота и не означает его приёмку. [Открытые PR](https://github.com/autoalexai-sketch/bruclean-service/pulls?q=is%3Apr+is%3Aopen)
