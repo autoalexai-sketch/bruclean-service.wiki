@@ -1,5 +1,24 @@
-Документация проекта BRUCLEAN — AI-Ready Website 2027.
+# BRUCLEAN — AI-Ready Website 2027
 
-- [Project Roadmap — Issue #68](https://github.com/autoalexai-sketch/bruclean-service/issues/68)
+Wiki хранит краткие решения, текущие статусы и ссылки на первичные материалы. Статусы этапов сверяются с [Roadmap #68](https://github.com/autoalexai-sketch/bruclean-service/issues/68). Подробности и критерии находятся в [content/](https://github.com/autoalexai-sketch/bruclean-service/tree/main/content), история изменений — в [PR](https://github.com/autoalexai-sketch/bruclean-service/pulls?q=is%3Apr).
 
-- [[Digital Independence — Audit & Recovery Plan 2027]]
+## Текущая работа
+
+**Stage 4F.2 — сбор завершён, приёмка PARTIAL — EVIDENCE VERIFICATION REQUIRED.** Пилот ожидает проверки источников. Полный benchmark ещё не начат. [GEO Benchmark](GEO-Benchmark)
+
+**Google Maps и Local SEO — WAITING FOR GOOGLE SUPPORT.** Статус сообщил владелец. [Roadmap #68](https://github.com/autoalexai-sketch/bruclean-service/issues/68)
+
+**Stage 9 — PAUSED — DEFERRED UNTIL WEBSITE COMPLETION.** Архивирование направления завершено. [[Digital Independence — Audit & Recovery Plan 2027]]
+
+## Оглавление
+
+| Страница | Содержание |
+| --- | --- |
+| [Website Stages](Website-Stages) | Реестр стадий, завершённые релизы, текущие и отложенные задачи. |
+| [Entity and Semantic Architecture](Entity-and-Semantic-Architecture) | Этапы 4A–4D и источники по сущностям, утверждениям и перелинковке. |
+| [Privacy and Consent](Privacy-and-Consent) | Релиз 4E.0, критерии проверки и границы доказательств. |
+| [Discovery and Indexability](Discovery-and-Indexability) | Аудит 4E.1 и оптимизация 4E.2. |
+| [GEO Benchmark](GEO-Benchmark) | Методика, статус 4F.2 и условия приёмки. |
+| [Decision Timeline](Decision-Timeline) | Подтверждённые решения, даты и первичные ссылки. |
+| [Wiki Maintenance](Wiki-Maintenance) | Обязательное обновление Wiki при закрытии этапа. |
+| [[Digital Independence — Audit & Recovery Plan 2027]] | Исторический срез Stage 9 и план восстановления. |

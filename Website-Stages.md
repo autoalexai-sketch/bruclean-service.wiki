@@ -1,0 +1,20 @@
+# Website Stages
+
+Срез на 10.12.2026. **COMPLETED** означает завершение по Roadmap. Результат слияния сверяется отдельно по PR. [Roadmap #68](https://github.com/autoalexai-sketch/bruclean-service/issues/68)
+
+| Этап | Статус | Первичная документация |
+| --- | --- | --- |
+| 1 — Technical Website Optimization | COMPLETED | [Релиз и доступность, PR #60](https://github.com/autoalexai-sketch/bruclean-service/pull/60) · [DEVLOG](https://github.com/autoalexai-sketch/bruclean-service/blob/main/DEVLOG.md) |
+| 2 — Visual Evidence & Case Studies | COMPLETED | [PR #61](https://github.com/autoalexai-sketch/bruclean-service/pull/61) · [Реестр кейсов](https://github.com/autoalexai-sketch/bruclean-service/blob/main/content/realizacje.json) · [Проверка релиза](https://github.com/autoalexai-sketch/bruclean-service/blob/main/content/realizacje-release-review.md) |
+| 3 — Services & B2B Expansion | COMPLETED | [PR #62](https://github.com/autoalexai-sketch/bruclean-service/pull/62) · [Ревью Stage 3B](https://github.com/autoalexai-sketch/bruclean-service/blob/main/content/stage-3b-review.md) |
+| 4A–4D — Entity, Content & Semantic Architecture | COMPLETED | [Источники по подэтапам](Entity-and-Semantic-Architecture) |
+| 4E.0 — Privacy & Consent | COMPLETED | [Архитектура и верификация](Privacy-and-Consent) |
+| 4E.1 — AI Discovery & Indexability | COMPLETED | [Аудит и границы доказательств](Discovery-and-Indexability) |
+| 4E.2 — Discovery Optimization | COMPLETED | [Релиз и регрессии](Discovery-and-Indexability) |
+| 4F.1 — GEO Methodology | COMPLETED | [PR #70](https://github.com/autoalexai-sketch/bruclean-service/pull/70) · [Методика](https://github.com/autoalexai-sketch/bruclean-service/blob/main/content/geo-benchmark-methodology.md) |
+| 4F.2 — GEO Pilot | Collection COMPLETED · Acceptance PARTIAL | [GEO Benchmark](GEO-Benchmark) · [Draft PR #71](https://github.com/autoalexai-sketch/bruclean-service/pull/71) |
+| 4F.2 — Full Benchmark, 4F.3–4F.5 | PENDING | [Условия запуска](GEO-Benchmark) · [План](https://github.com/autoalexai-sketch/bruclean-service/blob/main/content/stage-4f-execution-plan.md) |
+| 4G; 5–8 | PENDING | Production Acceptance, AEO & SEO, AI Agent, WebMCP, Dashboard. [Roadmap](https://github.com/autoalexai-sketch/bruclean-service/issues/68) |
+| 9 — Digital Independence & CRM Infrastructure | PAUSED — DEFERRED UNTIL WEBSITE COMPLETION | [[Digital Independence — Audit & Recovery Plan 2027]] |
+
+Открытые PR #35, #36 и #48 — отдельные предложения по контенту и реализации. Они не входят в перечисленные релизы. PR #71 — черновик документации пилота и не означает его приёмку. [Открытые PR](https://github.com/autoalexai-sketch/bruclean-service/pulls?q=is%3Apr+is%3Aopen)

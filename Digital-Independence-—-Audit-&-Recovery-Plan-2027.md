@@ -1,4 +1,4 @@
-**Статус — PAUSED — DEFERRED UNTIL WEBSITE COMPLETION.** Stage 9 начинается после завершения основного проекта AI-Ready Website 2027 и отдельного подтверждения владельца. Текущий этап сайта — Stage 4E.1. [Roadmap](https://github.com/autoalexai-sketch/bruclean-service/issues/68)
+**Статус — PAUSED — DEFERRED UNTIL WEBSITE COMPLETION.** Stage 9 начинается после завершения основного проекта AI-Ready Website 2027 и отдельного подтверждения владельца. На момент исходного снимка текущим этапом сайта был Stage 4E.1. Актуальный статус ведётся на главной Wiki. [Roadmap](https://github.com/autoalexai-sketch/bruclean-service/issues/68)
 
 ## Снимок аудита на 10 декабря 2026 года
 
@@ -20,4 +20,4 @@
 5. Провести сквозной тест на синтетических данных. Отдельно согласовать контроль получения заявок.
 6. По отдельному согласованию отключить лишние права и принять направление по результатам проверки.
 
-Корпоративные GA4/GTM, Consent Mode, формы и AI-чат остаются в основном проекте сайта. Передача социальных активов и CRM не блокирует Stage 4E.1. [Текущий production-релиз](https://github.com/autoalexai-sketch/bruclean-service/pull/67)
+Корпоративные GA4/GTM, Consent Mode, формы и AI-чат остаются в основном проекте сайта. Передача социальных активов и CRM не блокирует Stage 4E.1. [Исторический релиз Privacy & Consent](https://github.com/autoalexai-sketch/bruclean-service/pull/67)

@@ -1,0 +1,12 @@
+**BRUCLEAN — Wiki**
+
+- [Главная и оглавление](Home)
+- [Этапы проекта](Website-Stages)
+- [Entity и семантика](Entity-and-Semantic-Architecture)
+- [Privacy & Consent](Privacy-and-Consent)
+- [Discovery и индексируемость](Discovery-and-Indexability)
+- [GEO Benchmark](GEO-Benchmark)
+- [Хронология решений](Decision-Timeline)
+- [Правила обновления](Wiki-Maintenance)
+- [[Digital Independence — Audit & Recovery Plan 2027]]
+- [Roadmap #68](https://github.com/autoalexai-sketch/bruclean-service/issues/68)

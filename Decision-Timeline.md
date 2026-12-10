@@ -1,0 +1,13 @@
+# Decision Timeline
+
+Дата слияния указана по GitHub в Europe/Warsaw. Заметки о контрольных точках привязаны к Roadmap. Даты обсуждений без первичного подтверждения не подставлялись.
+
+| Дата | Решение | Первичный источник |
+| --- | --- | --- |
+| 07.12.2026 | Завершены техническая оптимизация и доступность, затем опубликованы кейсы и расширение B2B. | [PR #60](https://github.com/autoalexai-sketch/bruclean-service/pull/60) · [PR #61](https://github.com/autoalexai-sketch/bruclean-service/pull/61) · [PR #62](https://github.com/autoalexai-sketch/bruclean-service/pull/62) |
+| 07.12.2026 | Утверждены контроль коммерческих утверждений и структурированная идентичность компании. | [PR #63](https://github.com/autoalexai-sketch/bruclean-service/pull/63) · [PR #64](https://github.com/autoalexai-sketch/bruclean-service/pull/64) |
+| 08.12.2026 | Завершена семантическая архитектура контента. Отдельно оформлена процедура подтверждения владения аналитикой. | [PR #65](https://github.com/autoalexai-sketch/bruclean-service/pull/65) · [Roadmap](https://github.com/autoalexai-sketch/bruclean-service/issues/68) |
+| 09.12.2026 | Слит Privacy & Consent Hotfix. Опциональные интеграции оставлены отключёнными. | [PR #67](https://github.com/autoalexai-sketch/bruclean-service/pull/67) |
+| 10.12.2026 | Завершены аудит индексируемости и оптимизация discovery. | [PR #69](https://github.com/autoalexai-sketch/bruclean-service/pull/69) · [Приёмка](https://github.com/autoalexai-sketch/bruclean-service/issues/68) |
+| 10.12.2026 | Утверждена методология GEO. Сбор пилота завершён, методологическая приёмка остаётся открытой. | [PR #70](https://github.com/autoalexai-sketch/bruclean-service/pull/70) · [Draft PR #71](https://github.com/autoalexai-sketch/bruclean-service/pull/71) |
+| 10.12.2026 | Stage 9 оставлен на паузе, публичная страница архива опубликована. | [[Digital Independence — Audit & Recovery Plan 2027]] |
