@@ -19,6 +19,7 @@ Wiki хранит краткие решения, текущие статусы �
 | [Privacy and Consent](Privacy-and-Consent) | Релиз 4E.0, критерии проверки и границы доказательств. |
 | [Discovery and Indexability](Discovery-and-Indexability) | Аудит 4E.1 и оптимизация 4E.2. |
 | [GEO Benchmark](GEO-Benchmark) | Методика, статус 4F.2 и условия приёмки. |
+| [Search and AI Visibility](Search-and-AI-Visibility) | Видимость в Google и в ответах ИИ: срез 11.12.2026, запросы, страницы, выводы. |
 | [Decision Timeline](Decision-Timeline) | Подтверждённые решения, даты и первичные ссылки. |
 | [Documentation & Knowledge Management Policy](Documentation-%26-Knowledge-Management-Policy) | Обязательная политика v1.0 и Definition of Done. |
 | [Historical Documentation Audit](Historical-Documentation-Audit) | Проверяемая история проекта, восстановленные решения и оставшиеся пробелы. |
