@@ -7,3 +7,13 @@
 Индексирование конкретным поисковиком и присутствие в AI-ответах проверяются отдельными методами. [GEO Benchmark](GEO-Benchmark)
 
 **Контрольная проверка GSC 11.12.2026.** Отчёт «Индексирование страниц» (данные на 07.12.2026): 37 проиндексировано, 13 не проиндексировано. Причины: 9 — «просканирована, но пока не проиндексирована», 2 — переадресация, 2 — вариант с canonical. Проверка URL в реальном времени, 11.12: все 8 страниц, отправленных на индексацию, есть в индексе Google — realizacje, dla-biznesu, wspólnoty, zarządcy, obiekty komercyjne, lokalizacja nieszczelności, naprawa i uszczelnianie dachów, naprawa elewacji. В индексе также mycie-elewacji и mycie-dachow. Повторные запросы индексации не отправлялись. Следующие проверки — 15.12, 22.12, 08.01.
+
+**Bing Webmaster Tools, 11.12.2026.** Сайт был виден только под старым входом. По согласию владельца импортирован из GSC в BWT под аккаунтом kontakt@brucleanservice.pl: доступ только на чтение, роль Administrator. Sitemap в этом аккаунте пока не добавлен. Отчёты BWT обрабатываются до 48 часов. Проверка URL в Bing, 21 ключевая страница:
+
+| Статус в Bing | Страницы |
+| --- | --- |
+| ✅ В индексе (12) | главная, o-firmie, mycie-elewacji, mycie-dachow, mycie-kostki-brukowej, prace-wysokosciowe, czyszczenie-rynien, montaz-plotkow-sniegowych, czyszczenie-przemyslowe, malowanie-impregnacja, sprzatanie-pomieszczen, mycie-okien |
+| ⚠️ Найдена, но не просканирована (6) | odsniezanie-dachow (с 20.11), realizacje, dla-biznesu, lokalizacja-nieszczelnosci-dachow, naprawa-uszczelnianie-dachow, naprawa-elewacji (с 08.12) |
+| ❌ Bing не знает (3) | dla-biznesu/wspolnoty-mieszkaniowe, zarzadcy-nieruchomosci, obiekty-komercyjne-i-przemyslowe |
+
+Вывод: 9 из 21 ключевой страницы в Bing не показываются. Это почти все страницы Stage 3 и страница о снеге с крыш. ChatGPT Search и Copilot опираются на индекс Bing, поэтому это частично объясняет пропуски в ответах ИИ на зимние запросы и на запросы для B2B (гипотеза). Дальше по согласию владельца: добавить sitemap в BWT и запросить индексацию 9 страниц. IndexNow по-прежнему не активирован.
