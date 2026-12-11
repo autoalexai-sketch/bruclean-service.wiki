@@ -4,7 +4,7 @@ Wiki хранит краткие решения, текущие статусы �
 
 ## Текущая работа
 
-**GEO Pilot (4F.2) — COMPLETED WITH LIMITATIONS** (12.12.2026): 12 принятых наблюдений на 4 платформах из 5. Полный benchmark — NOT STARTED. Текущая работа: предварительное исследование 4F.3 (конкуренты) и 4F.4 (сущность, коммерческие утверждения, внешние источники). Stage 9 — PAUSED. [GEO Benchmark](GEO-Benchmark)
+**GEO Pilot (4F.2) — COMPLETED WITH LIMITATIONS** (12.12.2026): 12 принятых наблюдений на 4 платформах из 5. Полный benchmark — NOT STARTED. 4F.3 и 4F.4 — предварительное исследование COMPLETED (12.12.2026). 4F.5 — PENDING, Stage 5 — PREPARATION ONLY (предварительный backlog). Google Business Profile — WAITING FOR GOOGLE SUPPORT. Stage 9 — PAUSED. [GEO Benchmark](GEO-Benchmark)
 
 **Google Maps и Local SEO — WAITING FOR GOOGLE SUPPORT.** Статус сообщил владелец. [Roadmap #68](https://github.com/autoalexai-sketch/bruclean-service/issues/68)
 
