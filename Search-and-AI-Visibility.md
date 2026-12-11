@@ -112,3 +112,20 @@ Copilot (copilot.microsoft.com) без входа не отвечает, поэ�
 5. **Следующий срез** — 08.01.2027, тем же способом (GSC «Веб» + отчёт «Генеративный ИИ»), с сравнением 28 дней.
 
 [Roadmap #68](https://github.com/autoalexai-sketch/bruclean-service/issues/68) · [Website Stages](Website-Stages) · [Decision Timeline](Decision-Timeline)
+
+## Конкуренты, источники и информационный пробел (4F.3/4F.4, 12.12.2026)
+
+Предварительное исследование, только чтение, PR [#74](https://github.com/autoalexai-sketch/bruclean-service/pull/74).
+
+- **Реестр конкурентов:** 46 записей, у 21 идентичность подтверждена по белому списку VAT. Связанные предприятия (Bruclean, LuxeClean) учтены отдельно. [Реестр](https://github.com/autoalexai-sketch/bruclean-service/blob/main/content/geo-competitor-registry.json) · [Анализ](https://github.com/autoalexai-sketch/bruclean-service/blob/main/content/geo-competitor-analysis.md)
+- **Источники в ответах ИИ:** ChatGPT по Q09 цитировал зарубежные нерелевантные страницы. Ссылка BetaClean из ответа Gemini ведёт не на ту услугу. SCO Clean Up и SteinRein — иногородние, с «краковскими» страницами.
+- **Сравнение с 9 конкурентами.**
+  - Преимущества BruClean: отдельные страницы по всем 11 направлениям, в том числе płotki śniegowe; цена с факторами; FAQ; llms.txt.
+  - Недостатки: мало фото, нет формы на странице услуги, цены нет в разметке.
+  - Причинная связь с видимостью не установлена. [Матрица услуг](https://github.com/autoalexai-sketch/bruclean-service/blob/main/content/geo-service-competitiveness.md)
+- **Внешние источники.**
+  - Доказанная ошибка: Localo «BruClean Servise», без ссылки на сайт.
+  - pkt.pl показывает только варшавский регистрационный адрес.
+  - Присутствие в Oferteo и Fixly не проверено.
+  - [Карта источников](https://github.com/autoalexai-sketch/bruclean-service/blob/main/content/geo-citation-source-gap.md)
+- **Q05 (водостоки):** нет блока «od czego zależy zakres prac» и ориентиров цены, статья в блоге короткая. Вывод «бренда нет из-за нехватки текста» не делается. [Пробел](https://github.com/autoalexai-sketch/bruclean-service/blob/main/content/geo-informational-content-gap.md)
