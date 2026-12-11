@@ -13,8 +13,9 @@
 | 4E.2 — Discovery Optimization | COMPLETED | [Релиз и регрессии](Discovery-and-Indexability) |
 | 4F.1 — GEO Methodology | COMPLETED | [PR #70](https://github.com/autoalexai-sketch/bruclean-service/pull/70) · [Методика](https://github.com/autoalexai-sketch/bruclean-service/blob/main/content/geo-benchmark-methodology.md) |
 | 4F.2 — GEO Pilot | COMPLETED WITH LIMITATIONS | [GEO Benchmark](GEO-Benchmark) · [PR #71](https://github.com/autoalexai-sketch/bruclean-service/pull/71) · [Итоговая приёмка](https://github.com/autoalexai-sketch/bruclean-service/blob/main/content/geo-pilot-acceptance.md) |
-| 4F.2 — Full Benchmark | NOT STARTED | [Условия запуска](GEO-Benchmark) |
-| 4F.3 — Competitor Intelligence; 4F.4 — Entity & Citation | Preliminary research IN PROGRESS | [Roadmap #68](https://github.com/autoalexai-sketch/bruclean-service/issues/68) |
+| 4F.2 — Full Benchmark | NOT STARTED · протокол готов к утверждению | [Протокол](https://github.com/autoalexai-sketch/bruclean-service/blob/main/content/geo-benchmark-operational-protocol.md) |
+| 4F.3 — Competitor Intelligence; 4F.4 — Entity & Citation | Preliminary research COMPLETED (12.12.2026) | [PR #74](https://github.com/autoalexai-sketch/bruclean-service/pull/74) · [Search and AI Visibility](Search-and-AI-Visibility) · [Entity](Entity-and-Semantic-Architecture) |
+| 5 — AEO & SEO | PREPARATION ONLY · предварительный backlog | [Backlog](https://github.com/autoalexai-sketch/bruclean-service/blob/main/content/stage-5-backlog-preliminary.md) |
 | 4F.5 | PENDING | [План](https://github.com/autoalexai-sketch/bruclean-service/blob/main/content/stage-4f-execution-plan.md) |
 | 4G; 5–8 | PENDING | Production Acceptance, AEO & SEO, AI Agent, WebMCP, Dashboard. [Roadmap](https://github.com/autoalexai-sketch/bruclean-service/issues/68) |
 | 9 — Digital Independence & CRM Infrastructure | PAUSED — DEFERRED UNTIL WEBSITE COMPLETION | [[Digital Independence — Audit & Recovery Plan 2027]] |
