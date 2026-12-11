@@ -6,6 +6,7 @@
 - [Privacy & Consent](Privacy-and-Consent)
 - [Discovery и индексируемость](Discovery-and-Indexability)
 - [GEO Benchmark](GEO-Benchmark)
+- [Видимость в поиске и ИИ](Search-and-AI-Visibility)
 - [Хронология решений](Decision-Timeline)
 - [Обязательная политика документации](Documentation-%26-Knowledge-Management-Policy)
 - [Исторический аудит](Historical-Documentation-Audit)
