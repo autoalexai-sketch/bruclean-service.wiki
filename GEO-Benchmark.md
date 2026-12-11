@@ -2,11 +2,11 @@
 
 **Stage 4F.1 — COMPLETED.** Утверждённый протокол хранится в репозитории и связывает запросы, платформы, статус наблюдения и правила расчёта. [PR #70](https://github.com/autoalexai-sketch/bruclean-service/pull/70) · [Методика](https://github.com/autoalexai-sketch/bruclean-service/blob/main/content/geo-benchmark-methodology.md) · [Формулы](https://github.com/autoalexai-sketch/bruclean-service/blob/main/content/geo-benchmark-metrics.json)
 
-**Stage 4F.2 Pilot — Collection COMPLETED; acceptance PARTIAL — EVIDENCE VERIFICATION REQUIRED.** Контрольная точка 10.12.2026. Сбор отчётов завершён. Официальные показатели видимости не рассчитаны. [Roadmap #68](https://github.com/autoalexai-sketch/bruclean-service/issues/68) · [Документация пилота, Draft PR #71](https://github.com/autoalexai-sketch/bruclean-service/pull/71)
+**Stage 4F.2 GEO Pilot — COMPLETED WITH LIMITATIONS.** Методическое ревью ChatGPT: PASS WITH LIMITATIONS — GEO PILOT ACCEPTED (12.12.2026). Принято 12 наблюдений на 4 платформах из 5, Microsoft Copilot — только диагностика. Прогоны не объединяются, GEO Score не считается. Пропущенные и исключённые наблюдения не считаются отрицательным результатом. [Итоговая приёмка](https://github.com/autoalexai-sketch/bruclean-service/blob/main/content/geo-pilot-acceptance.md) · [PR #71](https://github.com/autoalexai-sketch/bruclean-service/pull/71), merge [247b546](https://github.com/autoalexai-sketch/bruclean-service/commit/247b546dbae13b9cc92ab0aec5fddcf98872eecc) · [Roadmap #68](https://github.com/autoalexai-sketch/bruclean-service/issues/68)
 
 Для приёмки нужно сверить первичные материалы, дословность Perplexity Q01, режим ChatGPT Search, нейтральность сессий и полноту источников. Google AI Mode и диагностика локальной и органической выдачи учитываются отдельно. Исходные материалы хранятся в закрытом рабочем пространстве.
 
-**Full Benchmark — PENDING PILOT ACCEPTANCE.** Подэтапы 4F.3–4F.5 ожидают утверждённого набора результатов. [План](https://github.com/autoalexai-sketch/bruclean-service/blob/main/content/stage-4f-execution-plan.md)
+**Full Benchmark — NOT STARTED.** 4F.3 и 4F.4 — предварительное исследование IN PROGRESS. 4F.5 — PENDING. [План](https://github.com/autoalexai-sketch/bruclean-service/blob/main/content/stage-4f-execution-plan.md)
 
 **Google Maps / Local SEO — WAITING FOR GOOGLE SUPPORT** по контрольной точке владельца. Направление ведётся параллельно. [Roadmap #68](https://github.com/autoalexai-sketch/bruclean-service/issues/68)
 
@@ -36,7 +36,7 @@
 
 Небрендовые запросы (n=6): упоминание 2, рекомендация 2, цитирование 3, прямая ссылка 2. Брендовые (n=3): упоминание 3, верная сущность и сайт 2.
 
-Gemini без персонализации не показывает BruClean по Q09. Ранний результат «первое место» объяснялся персонализацией.
+Gemini во временном чате не показывает BruClean по Q09, хотя в более ранней проверке вне протокола компания была первой. Различия между результатами могут быть связаны с персонализацией, аккаунтом, режимом поиска, временем и вариативностью генеративных ответов. Причинная связь не установлена.
 
 Microsoft Copilot ×3 — **отклонено (решение ChatGPT, вариант A, 11.12.2026)**: подлинность подтверждена скриншотами, SHA-256 записаны, но нейтральность и независимость сессий не подтверждены. Из метрик исключено, сохранено как диагностика. Перепроверка — отдельный прогон pilot-v1b-copilot (только Copilot × Q09/Q05/Q01). Владелец вводит запросы и проходит CAPTCHA, Claude фиксирует доказательства. Остальные 9 наблюдений не повторяются. Автоматическую отправку заблокировала проверка CAPTCHA. Владелец ввёл запросы сам и передал текст ответов, затем 3 скриншота той же беседы: они совпадают с текстом, но аккаунт, режим временного чата и время на них не видны. Аккаунт принадлежит связанному предприятию.  По тексту: Q09 — пятое место из шести, Q05 — сайт только в источниках, Q01 — верно, но формулировка «z certyfikatami IRATA» сильнее, чем на сайте.
 
@@ -46,4 +46,4 @@ Microsoft Copilot ×3 — **отклонено (решение ChatGPT, вари
 
 **pilot-v1b-copilot и закрытие Copilot, 11.12.2026.** Без входа Copilot не отвечает (20:48 UTC, platform_unavailable). Около 20:58–21:00 UTC владелец задал три вопроса в окне инкогнито под личным аккаунтом Microsoft. Q09 — BruClean не упомянут, Q05 — бренда нет, Q01 — верно. Условие ChatGPT для приёмки — каждый вопрос в новом чате — не выполнено: все три вопроса заданы в одном чате. **Решение владельца: Copilot для 4F.2 закрыт, повторов нет**, все наблюдения Copilot — только диагностика.
 
-**Итоговая приёмка 4F.2 — проект готов.** Принято 12 наблюдений на 4 платформах из 5: pilot-v1 — 3 (Google AI Overviews), pilot-v1b — 9 (ChatGPT, Perplexity, Gemini). Прогоны не объединяются, GEO Score не считается. Ждёт решения владельца после методического ревью. [Проект приёмки](https://github.com/autoalexai-sketch/bruclean-service/blob/docs/stage-4f2-pilot-collection/content/geo-pilot-acceptance.md) · [PR #71](https://github.com/autoalexai-sketch/bruclean-service/pull/71)
+**Итоговая приёмка 4F.2 — принята (PASS WITH LIMITATIONS, 12.12.2026).** Принято 12 наблюдений на 4 платформах из 5: pilot-v1 — 3 (Google AI Overviews), pilot-v1b — 9 (ChatGPT, Perplexity, Gemini). Прогоны не объединяются, GEO Score не считается. [Итоговая приёмка](https://github.com/autoalexai-sketch/bruclean-service/blob/main/content/geo-pilot-acceptance.md) · [PR #71](https://github.com/autoalexai-sketch/bruclean-service/pull/71)
