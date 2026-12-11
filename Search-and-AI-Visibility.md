@@ -78,6 +78,31 @@ Copilot (copilot.microsoft.com) без входа не отвечает, поэ�
 - Главный риск — путаница с Bruclean (bruclean.pl, отдельная карточка с 83 отзывами и другим телефоном) и bruclean.com.pl (Варшава). Бренд-запросы большинство ИИ разводят верно, Gemini — нет.
 - Информационные запросы (Q05) бренд не приносят. Нужен экспертный текст про rynny, где компания и Краков названы прямо.
 
+### Клиентские вопросы (11.12.2026, 00:50–01:30 UTC)
+
+Четыре дополнительных вопроса в формулировках клиента. Их нет в наборе GEO Benchmark (30 запросов). Условия те же: польский язык, один запуск, новая сессия, без повторов.
+
+- **C1** «Ile kosztuje mycie kostki brukowej w Krakowie za m2? Podaj firmy.»
+- **C2** «Kto w Krakowie odśnieża dachy i usuwa sople? Podaj firmy.»
+- **C3** «Polecisz firmę do mycia dachu z dachówki w Krakowie? Podaj strony.»
+- **C4** «Kto zamontuje płotki śniegowe na dachu w Krakowie? Podaj firmy.»
+
+| Вопрос | Perplexity | ChatGPT | Bing Copilot Search | Google AI Overviews | Gemini |
+| --- | --- | --- | --- | --- | --- |
+| C1 цена kostki | ✅ в списке, «8–16 zł/m²», цена верна | ❌ | ❌ | ❌ в видимой части | ✅ 1-я фирма в списке |
+| C2 odśnieżanie, sople | ✅ 1-е место | ❌ | ❌ | ✅ карточка без рейтинга, ссылка на `/uslugi/odsniezanie-dachow.html` | ❌ |
+| C3 mycie dachu | ✅ отдельно от Bruclean, «od ok. 10 zł/m²» | ✅ 2-е место, «5,0 (15 opinii)» — верно | ❌ вместо нас Bruclean (bruclean.pl) | ❌ вместо нас Bruclean (bruclean.pl) | ⚪ отказ («Nie jestem przeznaczony do takich celów») |
+| C4 płotki | ✅ 1-е место; «certyfikat IRATA» — преувеличение, на сайте «z udziałem alpinistów IRATA» | ❌ в источниках только bruclean.pl | ✅ отдельно от Bruclean, ссылка на `/uslugi/montaz-plotkow-sniegowych.html` | ✅ 2-е место после Bruclean, ссылка на страницу услуги | ❌ |
+
+**Итог:** упоминание в 9 из 20 ответов. Perplexity — 4 из 4, Google — 2 из 4, ChatGPT, Bing и Gemini — по 1 из 4.
+
+**Наблюдения (гипотезы, не доказанные причины):**
+- **Мойка крыш (C3) уходит партнёру.** В Bing и Google вместо BruClean Service показывается Bruclean (bruclean.pl). Bing считает, что цены публикует только SkyHigh, — значит, страницу `/uslugi/mycie-dachow.html` с ценами 10–24 zł/m² он не использует.
+- **Зимние запросы (C2) в Gemini и ChatGPT строятся по картам.** Там выигрывают карточки с категорией «Prace na wysokościach». Карточка BruClean Service показывается как «Mycie ciśnieniowe». Категорию трогать нельзя до ответа поддержки Google.
+- **В C2 у Google карточка BruClean Service по адресу Marii Jaremy 9 показана без рейтинга,** в Q09 — с рейтингом 5,0 (15). Возможно, это разные профили из трёх существующих. Учесть при объединении профилей.
+- **Ценовые запросы (C1) ChatGPT и Bing собирают с отдельных страниц «cennik».** Отдельного прайса на сайте нет, цены стоят внутри страниц услуг.
+- **Факты о компании везде, где она упомянута, верны:** телефон, сайт, цены, 15 отзывов. Отзывы партнёра нам не приписаны.
+
 ## Выводы и следующие шаги
 
 1. **Google Maps — главное узкое место.** Карточка в статусе WAITING FOR GOOGLE SUPPORT. Для локальных услуг основные клики идут через карту. После восстановления — отзывы клиентов.
