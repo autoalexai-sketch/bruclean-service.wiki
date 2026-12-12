@@ -55,3 +55,18 @@ Microsoft Copilot ×3 — **отклонено (решение ChatGPT, вари
 - Скриншот без сведений о сессии не подтверждает нейтральность.
 
 Пять уточнений для методики v1.1 — предложение, ждёт решения. Методика v1 задним числом не меняется. Полный benchmark — NOT STARTED. [Протокол](https://github.com/autoalexai-sketch/bruclean-service/blob/main/content/geo-benchmark-operational-protocol.md)
+
+
+## Full baseline v1 — IN PROGRESS (12.12.2026, вечер)
+
+- Окно 1 (Q01–Q15) стартовало ~19:40 UTC, прод `1b736b6`.
+- **Поправка A1 (решение владельца):** Perplexity исключён (без входа блок после 3 запросов); Google AI Overviews — отдельный блок 13.12 утром (CAPTCHA после 3 запросов, CAPTCHA не решаем).
+- Baseline: ChatGPT Search, Gemini, Google AIO — 90 наблюдений.
+
+| Платформа | Q01–Q15 |
+|---|---|
+| ChatGPT Search | 15/15 valid |
+| Gemini | 14 valid, Q13 техсбой |
+| Google AIO | Q01 valid, Q02 нет AIO, Q03 CAPTCHA → блок 13.12 |
+
+Протокол: `content/geo-benchmark-operational-protocol.md` (PR #83). Доказательства — только в приватном архиве.
