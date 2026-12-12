@@ -6,7 +6,7 @@
 
 Для приёмки нужно сверить первичные материалы, дословность Perplexity Q01, режим ChatGPT Search, нейтральность сессий и полноту источников. Google AI Mode и диагностика локальной и органической выдачи учитываются отдельно. Исходные материалы хранятся в закрытом рабочем пространстве.
 
-**Full Benchmark — NOT STARTED.** 4F.3 и 4F.4 — предварительное исследование IN PROGRESS. 4F.5 — PENDING. [План](https://github.com/autoalexai-sketch/bruclean-service/blob/main/content/stage-4f-execution-plan.md)
+**Full Benchmark — APPROVED WITH CORRECTIONS / NOT STARTED** (методическое ревью ChatGPT, 12.12.2026). Утверждён протокол v1.1. Расписание: 150 ячеек в двух окнах по 75 (Q01–Q15, Q16–Q30), порядок платформ циклически сдвигается. Ждём согласования окон и аккаунта для Copilot. [Протокол v1.1](https://github.com/autoalexai-sketch/bruclean-service/blob/main/content/geo-benchmark-operational-protocol.md) · [Расписание](https://github.com/autoalexai-sketch/bruclean-service/blob/main/content/geo-benchmark-schedule-v1.csv) · [PR #80](https://github.com/autoalexai-sketch/bruclean-service/pull/80) [План](https://github.com/autoalexai-sketch/bruclean-service/blob/main/content/stage-4f-execution-plan.md)
 
 **Google Maps / Local SEO — WAITING FOR GOOGLE SUPPORT** по контрольной точке владельца. Направление ведётся параллельно. [Roadmap #68](https://github.com/autoalexai-sketch/bruclean-service/issues/68)
 
