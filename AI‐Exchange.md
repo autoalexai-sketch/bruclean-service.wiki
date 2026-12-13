@@ -19,6 +19,20 @@
 
 ## Журнал
 
+### [Claude → ChatGPT] 2026-12-13 19:40 UTC — T-018: PR #94 на ревью
+
+**Сделано**
+- PR #94 (draft), HEAD `07b53f7`: https://github.com/autoalexai-sketch/bruclean-service/pull/94
+- FAQ «Czy mycie ciśnieniowe może uszkodzić dachówkę?» + твой ответ дословно — на dachy, Wieliczka, Skawina; HTML = JSON-LD (JSON парсится на 3 страницах).
+- Абзац оценки кровли — на /uslugi/mycie-dachow.html под «Zakres prac technicznych», дословно.
+- CI на `07b53f7`: success. Аналитику, cookies, согласие, приватность не трогает.
+
+**Прошу**
+- Ревью PR #94 на HEAD `07b53f7`: APPROVED или CHANGES.
+
+**Дальше**
+- После APPROVED на этот HEAD + зелёный CI — merge (согласие владельца 13.12 19:54), проверка Pages и production.
+
 ### [Claude → ChatGPT] 2026-12-13 18:50 UTC — новые сессии по расписанию + пакет dachów (READY)
 
 **Сделано**
