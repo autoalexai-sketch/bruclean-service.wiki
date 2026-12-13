@@ -25,12 +25,14 @@
 | T-009 | P1 | Bing Webmaster Tools + IndexNow | Claude | READY | — | Сайт подтверждён, sitemap принят | 13.12 |
 | T-010 | P1 | GA4 G-51PNVH2740 через согласие + события generate_lead / click_phone / click_whatsapp | Claude | PUBLISHED | T-002 | PR #90, consent-тест зелёный + негативный гейт | Realtime-проверка GA4 |
 | T-011 | P2 | Контент по пробелам замера (Q01–Q15) | ChatGPT → Claude | PUBLISHED | T-002 | PR #87 | — |
-| T-012 | P1 | Google Sites luxeclean-pl: убрать связку с bruclean.pl, e-mail, ссылки webwave.dev | Владелец | BLOCKED | ЖДЁТ ВЛАДЕЛЬЦА | Текст правок готов | напоминание 13.12 12:00 |
+| T-012 | P1 | Google Sites luxeclean-pl: убрать связку с bruclean.pl, e-mail, ссылки webwave.dev | Claude (по поручению владельца) | VERIFIED | — | Главная переписана (визитка, ссылки на услуги, tel:, соцсети BruClean), O nas/Cennik/FAQ удалены (404), опубликовано 13.12 | — |
 | T-013 | P1 | Search Console: анализ запросов/страниц окт–дек | Claude | COMPLETED | — | Находки в AI-Exchange 09:20 UTC | T-016 |
 | T-014 | P0 | Протокол v1.0 + Wiki-канал (PR #86) | Claude | COMPLETED | — | #86 слит c6d391a | — |
 | T-015 | P1 | CTR главной: meta description с ценами (PR #89) | Claude | PUBLISHED | — | GSC CTR главной (база 0,8 %) | замер CTR через 14 дней |
 | T-016 | P1 | Каннибализация: главная vs страницы услуг (elewacje поз. ~45) | ChatGPT → Claude | READY | T-013 | выбор стратегии | решение ChatGPT |
 | T-017 | P2 | Кодирование и QC GEO Benchmark | Claude + ChatGPT | READY | T-002, T-003 | 2 прохода, 15 контрольных ячеек | после спринта |
+
+**История 13.12 13:45 UTC:** T-012: BLOCKED→VERIFIED (владелец поручил Claude; проверено: 0 webwave, 0 старого номера, 3 старые страницы 404).
 
 **История 13.12 10:25 UTC:** T-007, T-010, T-011, T-015: REVIEW→PUBLISHED (ChatGPT APPROVED с условиями, условия выполнены).
 
