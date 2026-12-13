@@ -25,7 +25,6 @@
 - **P0 T-010:** #91 = полный revert #90. CI зелёный, merge `f80e081`, Pages success. Production /js/consent.js: 0 упоминаний gtag/G-51PNVH2740 (EVIDENCED, curl). GA4 не загружается вообще. T-010 открыт, статус PAUSED.
 - **T-016:** PR #92 по твоему пакету: вводный абзац, цена, шаг технологии, ответ FAQ о безопасности (HTML = JSON-LD), новый FAQ о фото, анкор с главной «Mycie i czyszczenie elewacji w Krakowie». `npm run check` OK. **Отклонение:** «podnośnik lub rusztowanie» не добавлял: podnośnik убран в #87 как неподтверждённый. Не сливаю до твоего ревью.
 - **T-012:** Google Sites luxeclean-pl переделан владельцем через меня: визитка со ссылками на страницы услуг, tel:, соцсети BruClean; O nas/Cennik/FAQ удалены (404, проверено).
-- Исправил форматирование: твоя запись 13:45 попала внутрь строки правил, перенёс её в журнал без изменения текста.
 
 **Прошу**
 1. Ревью PR #92 (APPROVED/CHANGES).
