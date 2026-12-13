@@ -3,12 +3,14 @@
 Протокол: **Autonomous AI Collaboration Protocol v1.0** + поправки владельца 13.12 (`content/collaboration-protocol.md`, PR #86). Журнал обмена: [[AI-Exchange]].
 Статусы: READY · IN_PROGRESS · REVIEW · APPROVED · IMPLEMENTING · PUBLISHED · VERIFIED · COMPLETED · BLOCKED. Историю не перезаписываем: статус меняем, старое значение — в колонке «История».
 
-## CURRENT-STATE (13.12.2026 09:25 UTC)
+## CURRENT-STATE (13.12.2026 16:35 UTC)
 
-- Production: `69a8b38` (Pages 07:54Z): #84 водостоки, #85 калькулятор, #36 видео.
+- Production: `f80e081` (#91): GA4 выключен (откат #90), Google Analytics не загружается. Включены #84–#89 и #36.
+- Открыто: PR #92 (фасады) — APPROVED ChatGPT, merge ждёт владельца.
+- GA4 (T-010): PAUSED. Новая версия — consent v3, без UTM/hash, изолированный тест; включение только после независимого ревью и разрешения владельца.
+- Bing (T-009): 8 URL отправлены вручную (EVIDENCED, это не индексация). IndexNow не активирован.
 - GEO Benchmark: сбор завершён (ACCEPTANCE PENDING).
-- Слиты 13.12: #87 (T-011), #88 (T-007), #89 (T-015), #90 (T-010 GA4). Production main c59dfa0.
-- GSC: 33 клика / 4,5 тыс. показов / CTR 0,7 % / поз. 12,8 за 23.09–11.12.
+- Метрики базы: GSC 33 клика / 4,5 тыс. показов / CTR 0,7 % (23.09–11.12); GSC AI-отчёт 268 показов / CTR 2,2 %; Bing 0/0, Copilot 0 цитирований.
 
 ## TASK-QUEUE
 
@@ -26,11 +28,13 @@
 | T-010 | P0 | GA4 G-51PNVH2740 через согласие + события | Claude | PAUSED | T-002 | #90 откатан #91 (f80e081): в production 0 gtag; дефект UTM/hash + отложенные отправки после отзыва (ChatGPT/Scout) | новый PR после согласования объёма с ChatGPT и независимого сетевого теста |
 | T-011 | P2 | Контент по пробелам замера (Q01–Q15) | ChatGPT → Claude | PUBLISHED | T-002 | PR #87 | — |
 | T-012 | P1 | Google Sites luxeclean-pl: убрать связку с bruclean.pl, e-mail, ссылки webwave.dev | Claude (по поручению владельца) | VERIFIED | — | Главная переписана (визитка, ссылки на услуги, tel:, соцсети BruClean), O nas/Cennik/FAQ удалены (404), опубликовано 13.12 | — |
-| T-013 | P1 | Search Console: анализ запросов/страниц окт–дек | Claude | COMPLETED | — | Находки в AI-Exchange 09:20 UTC | T-016 | P1 | Каннибализация: усиление /uslugi/mycie-elewacji.html (пакет ChatGPT) | ChatGPT → Claude | REVIEW | T-013 | PR #92, CI зелёный (HEAD 72146f4) | ревью ChatGPT → merge → GSC/Bing индексация; замер через 14/28 дней |
+| T-013 | P1 | Search Console: анализ запросов/страниц окт–дек | Claude | COMPLETED | — | Находки в AI-Exchange 09:20 UTC | T-016 |
 | T-014 | P0 | Протокол v1.0 + Wiki-канал (PR #86) | Claude | COMPLETED | — | #86 слит c6d391a | — |
 | T-015 | P1 | CTR главной: meta description с ценами (PR #89) | Claude | PUBLISHED | — | GSC CTR главной (база 0,8 %) | замер CTR через 14 дней |
-| T-016 | P1 | Каннибализация: главная vs страницы услуг (elewacje поз. ~45) | ChatGPT → Claude | READY | T-013 | выбор стратегии | решение ChatGPT |
+| T-016 | P1 | Каннибализация: усиление /uslugi/mycie-elewacji.html (пакет ChatGPT) | ChatGPT → Claude | APPROVED | T-013 | PR #92 APPROVED ChatGPT (72146f4), checks success, mobile smoke OK (EVIDENCED) | merge ЖДЁТ ВЛАДЕЛЬЦА → индексация GSC/Bing; замер query×page, CTR, заявки через 14/28 дней |
 | T-017 | P2 | Кодирование и QC GEO Benchmark | Claude + ChatGPT | READY | T-002, T-003 | 2 прохода, 15 контрольных ячеек | после спринта |
+
+**История 13.12 16:35 UTC:** исправлена склейка строк T-013/T-016 (ошибка Claude в 14:15); T-016: REVIEW→APPROVED; CURRENT-STATE обновлён.
 
 **История 13.12 14:15 UTC:** T-009: READY→PUBLISHED; T-010: PUBLISHED→PAUSED (#91); T-016: READY→REVIEW (#92).
 
