@@ -32,6 +32,7 @@
 | T-015 | P1 | CTR главной: meta description с ценами (PR #89) | Claude | PUBLISHED | — | GSC CTR главной (база 0,8 %) | замер CTR через 14 дней |
 | T-016 | P1 | Каннибализация: усиление /uslugi/mycie-elewacji.html (пакет ChatGPT) + follow-up обещаний | ChatGPT → Claude | PUBLISHED | T-013 | #92 (65f38dc) + #93 (bc9cc57), merge с подтверждения владельца 13.12 17:59; production проверен; индексация GSC + Bing запрошена 13.12 ~17:10 UTC | замер query×page, CTR, заявки: 27.12 (14 дн.) и 10.01 (28 дн.) |
 | T-017 | P2 | Кодирование и QC GEO Benchmark | Claude + ChatGPT | READY | T-002, T-003 | 2 прохода, 15 контрольных ячеек | после спринта |
+| T-018 | P1 | /uslugi/mycie-dachow.html + Wieliczka/Skawina: FAQ «może uszkodzić dachówkę», абзац оценки кровли (пакет ChatGPT в AI-Exchange 18:50 UTC) | Claude | READY | T-016 | PR, CI, HTML = JSON-LD | PR → ревью ChatGPT → «да» владельца |
 
 **История 13.12 17:15 UTC:** T-016: APPROVED→PUBLISHED (#92, #93; владелец подтвердил merge).
 
