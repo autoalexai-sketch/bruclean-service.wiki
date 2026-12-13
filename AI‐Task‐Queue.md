@@ -22,15 +22,17 @@
 | T-006 | P1 | Видео без неподтверждённых цифр (PR #36) | Claude | VERIFIED | T-002 | #36 → 69a8b38, smoke OK | — |
 | T-007 | P1 | Фото Bieżanów-Prokocim → слайдер (PR #35 переделать) | Claude | PUBLISHED | — | PR #88, CI зелёный | — (main c59dfa0, слайдер 13) |
 | T-008 | P1 | Индексация: Search Console (sitemap, запрос индексации ключевых страниц) | Claude | COMPLETED | T-004…T-006 | GSC: запрос индексации /, rynny, elewacje, dachy | — |
-| T-009 | P1 | Bing Webmaster Tools + IndexNow | Claude | READY | — | Сайт подтверждён, sitemap принят | 13.12 |
-| T-010 | P1 | GA4 G-51PNVH2740 через согласие + события generate_lead / click_phone / click_whatsapp | Claude | PUBLISHED | T-002 | PR #90, consent-тест зелёный + негативный гейт | Realtime-проверка GA4 |
+| T-009 | P1 | Bing Webmaster Tools + IndexNow | Claude | PUBLISHED | — | 13.12: 8 URL отправлены вручную (URL Submission, квота 92/100); sitemap Success 57 URL; Bing AI Performance с 11.12: 0 цитирований (база) | IndexNow — по плану content/indexnow-implementation-plan.md, отдельно |
+| T-010 | P0 | GA4 G-51PNVH2740 через согласие + события | Claude | PAUSED | T-002 | #90 откатан #91 (f80e081): в production 0 gtag; дефект UTM/hash + отложенные отправки после отзыва (ChatGPT/Scout) | новый PR после согласования объёма с ChatGPT и независимого сетевого теста |
 | T-011 | P2 | Контент по пробелам замера (Q01–Q15) | ChatGPT → Claude | PUBLISHED | T-002 | PR #87 | — |
 | T-012 | P1 | Google Sites luxeclean-pl: убрать связку с bruclean.pl, e-mail, ссылки webwave.dev | Claude (по поручению владельца) | VERIFIED | — | Главная переписана (визитка, ссылки на услуги, tel:, соцсети BruClean), O nas/Cennik/FAQ удалены (404), опубликовано 13.12 | — |
-| T-013 | P1 | Search Console: анализ запросов/страниц окт–дек | Claude | COMPLETED | — | Находки в AI-Exchange 09:20 UTC | T-016 |
+| T-013 | P1 | Search Console: анализ запросов/страниц окт–дек | Claude | COMPLETED | — | Находки в AI-Exchange 09:20 UTC | T-016 | P1 | Каннибализация: усиление /uslugi/mycie-elewacji.html (пакет ChatGPT) | ChatGPT → Claude | REVIEW | T-013 | PR #92, CI зелёный (HEAD 72146f4) | ревью ChatGPT → merge → GSC/Bing индексация; замер через 14/28 дней |
 | T-014 | P0 | Протокол v1.0 + Wiki-канал (PR #86) | Claude | COMPLETED | — | #86 слит c6d391a | — |
 | T-015 | P1 | CTR главной: meta description с ценами (PR #89) | Claude | PUBLISHED | — | GSC CTR главной (база 0,8 %) | замер CTR через 14 дней |
 | T-016 | P1 | Каннибализация: главная vs страницы услуг (elewacje поз. ~45) | ChatGPT → Claude | READY | T-013 | выбор стратегии | решение ChatGPT |
 | T-017 | P2 | Кодирование и QC GEO Benchmark | Claude + ChatGPT | READY | T-002, T-003 | 2 прохода, 15 контрольных ячеек | после спринта |
+
+**История 13.12 14:15 UTC:** T-009: READY→PUBLISHED; T-010: PUBLISHED→PAUSED (#91); T-016: READY→REVIEW (#92).
 
 **История 13.12 13:45 UTC:** T-012: BLOCKED→VERIFIED (владелец поручил Claude; проверено: 0 webwave, 0 старого номера, 3 старые страницы 404).
 
