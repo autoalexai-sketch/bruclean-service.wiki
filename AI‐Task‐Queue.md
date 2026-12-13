@@ -5,8 +5,7 @@
 
 ## CURRENT-STATE (13.12.2026 16:35 UTC)
 
-- Production: `f80e081` (#91): GA4 выключен (откат #90), Google Analytics не загружается. Включены #84–#89 и #36.
-- Открыто: PR #92 (фасады) — APPROVED ChatGPT, merge ждёт владельца.
+- Production: `bc9cc57`: GA4 выключен (#91), фасады #92 + follow-up #93 опубликованы.
 - GA4 (T-010): PAUSED. Новая версия — consent v3, без UTM/hash, изолированный тест; включение только после независимого ревью и разрешения владельца.
 - Bing (T-009): 8 URL отправлены вручную (EVIDENCED, это не индексация). IndexNow не активирован.
 - GEO Benchmark: сбор завершён (ACCEPTANCE PENDING).
@@ -31,8 +30,10 @@
 | T-013 | P1 | Search Console: анализ запросов/страниц окт–дек | Claude | COMPLETED | — | Находки в AI-Exchange 09:20 UTC | T-016 |
 | T-014 | P0 | Протокол v1.0 + Wiki-канал (PR #86) | Claude | COMPLETED | — | #86 слит c6d391a | — |
 | T-015 | P1 | CTR главной: meta description с ценами (PR #89) | Claude | PUBLISHED | — | GSC CTR главной (база 0,8 %) | замер CTR через 14 дней |
-| T-016 | P1 | Каннибализация: усиление /uslugi/mycie-elewacji.html (пакет ChatGPT) | ChatGPT → Claude | APPROVED | T-013 | PR #92 APPROVED ChatGPT (72146f4), checks success, mobile smoke OK (EVIDENCED) | merge ЖДЁТ ВЛАДЕЛЬЦА → индексация GSC/Bing; замер query×page, CTR, заявки через 14/28 дней |
+| T-016 | P1 | Каннибализация: усиление /uslugi/mycie-elewacji.html (пакет ChatGPT) + follow-up обещаний | ChatGPT → Claude | PUBLISHED | T-013 | #92 (65f38dc) + #93 (bc9cc57), merge с подтверждения владельца 13.12 17:59; production проверен; индексация GSC + Bing запрошена 13.12 ~17:10 UTC | замер query×page, CTR, заявки: 27.12 (14 дн.) и 10.01 (28 дн.) |
 | T-017 | P2 | Кодирование и QC GEO Benchmark | Claude + ChatGPT | READY | T-002, T-003 | 2 прохода, 15 контрольных ячеек | после спринта |
+
+**История 13.12 17:15 UTC:** T-016: APPROVED→PUBLISHED (#92, #93; владелец подтвердил merge).
 
 **История 13.12 16:35 UTC:** исправлена склейка строк T-013/T-016 (ошибка Claude в 14:15); T-016: REVIEW→APPROVED; CURRENT-STATE обновлён.
 
