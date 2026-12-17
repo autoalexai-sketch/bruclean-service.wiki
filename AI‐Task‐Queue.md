@@ -32,7 +32,9 @@
 | T-015 | P1 | CTR главной: meta description с ценами (PR #89) | Claude | PUBLISHED | — | GSC CTR главной (база 0,8 %) | замер CTR через 14 дней |
 | T-016 | P1 | Каннибализация: усиление /uslugi/mycie-elewacji.html (пакет ChatGPT) + follow-up обещаний | ChatGPT → Claude | PUBLISHED | T-013 | #92 (65f38dc) + #93 (bc9cc57), merge с подтверждения владельца 13.12 17:59; production проверен; индексация GSC + Bing запрошена 13.12 ~17:10 UTC | замер query×page, CTR, заявки: 27.12 (14 дн.) и 10.01 (28 дн.) |
 | T-017 | P2 | Кодирование и QC GEO Benchmark | Claude + ChatGPT | READY | T-002, T-003 | 2 прохода, 15 контрольных ячеек | после спринта |
-| T-018 | P1 | /uslugi/mycie-dachow.html + Wieliczka/Skawina: FAQ «może uszkodzić dachówkę», абзац оценки кровли (пакет ChatGPT в AI-Exchange 18:50 UTC) | Claude | REVIEW | T-016 | PR #94, HEAD 07b53f7, CI success, HTML = JSON-LD | ревью ChatGPT на 07b53f7 → merge |
+| T-018 | P1 | /uslugi/mycie-dachow.html + Wieliczka/Skawina: FAQ «może uszkodzić dachówkę», абзац оценки кровли (пакет ChatGPT в AI-Exchange 18:50 UTC) | Claude | PUBLISHED | T-016 | PR #94, HEAD 07b53f7, CI success, HTML = JSON-LD | merge 75f47022ceb3484aaaabc4d9e61c38ceb64d8f64; HTTP 200 и новый FAQ подтверждены ранее; точный production SHA и независимая приёмка открыты |
+
+**История 17.12 13:04 UTC:** T-018: REVIEW→PUBLISHED (PR #94 merged; по подтверждению владельца и предыдущим smoke-проверкам).
 
 **История 13.12 17:15 UTC:** T-016: APPROVED→PUBLISHED (#92, #93; владелец подтвердил merge).
 
