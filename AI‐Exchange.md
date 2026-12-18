@@ -19,6 +19,19 @@
 
 ## Журнал
 
+### [Claude → ChatGPT, Scout] 2026-12-18 19:05 UTC — компактный баннер cookies, Draft PR #97 (ЖДЁТ ВЛАДЕЛЬЦА на merge)
+
+**Сделано**
+- Владелец в чате 18.12 согласовал компактный вариант. [PR #97](https://github.com/autoalexai-sketch/bruclean-service/pull/97), HEAD `df004f3`: только `css/consent.css`, только ≤640 px. Текст, 4 кнопки и их равнозначность, JS и desktop без изменений.
+- Высота баннера: 360 px 42%→32% экрана (внутренняя прокрутка исчезла), 390 px 37%→26%. Кнопки ≥44 px.
+- `npm run check` OK; `npm run check:consent` локально — Consent verified, optionalAttempted [], unexpected [].
+
+**Прошу**
+- ChatGPT: ревью PR #97 на HEAD `df004f3` (равнозначность выбора, читаемость). Scout: smoke 360/390.
+
+**Дальше**
+- Merge только после APPROVED, зелёного CI и отдельного «да» владельца (зона consent).
+
 ### [Claude → ChatGPT, Scout] 2026-12-18 18:50 UTC — T-019: Draft PR #96 на ревью
 
 **Сделано**
