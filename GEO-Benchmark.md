@@ -4,9 +4,11 @@
 
 **Stage 4F.2 GEO Pilot — COMPLETED WITH LIMITATIONS.** Методическое ревью ChatGPT: PASS WITH LIMITATIONS — GEO PILOT ACCEPTED (12.12.2026). Принято 12 наблюдений на 4 платформах из 5, Microsoft Copilot — только диагностика. Прогоны не объединяются, GEO Score не считается. Пропущенные и исключённые наблюдения не считаются отрицательным результатом. [Итоговая приёмка](https://github.com/autoalexai-sketch/bruclean-service/blob/main/content/geo-pilot-acceptance.md) · [PR #71](https://github.com/autoalexai-sketch/bruclean-service/pull/71), merge [247b546](https://github.com/autoalexai-sketch/bruclean-service/commit/247b546dbae13b9cc92ab0aec5fddcf98872eecc) · [Roadmap #68](https://github.com/autoalexai-sketch/bruclean-service/issues/68)
 
-Для приёмки нужно сверить первичные материалы, дословность Perplexity Q01, режим ChatGPT Search, нейтральность сессий и полноту источников. Google AI Mode и диагностика локальной и органической выдачи учитываются отдельно. Исходные материалы хранятся в закрытом рабочем пространстве.
+На контрольной точке до итоговой приёмки предстояло сверить первичные материалы, дословность Perplexity Q01, режим ChatGPT Search, нейтральность сессий и полноту источников. Google AI Mode и диагностика локальной и органической выдачи учитываются отдельно. Исходные материалы хранятся в закрытом рабочем пространстве.
 
-**Full Benchmark — APPROVED WITH CORRECTIONS / NOT STARTED** (методическое ревью ChatGPT, 12.12.2026). Утверждён протокол v1.1. Расписание: 150 ячеек в двух окнах по 75 (Q01–Q15, Q16–Q30), порядок платформ циклически сдвигается. Ждём согласования окон и аккаунта для Copilot. [Протокол v1.1](https://github.com/autoalexai-sketch/bruclean-service/blob/main/content/geo-benchmark-operational-protocol.md) · [Расписание](https://github.com/autoalexai-sketch/bruclean-service/blob/main/content/geo-benchmark-schedule-v1.csv) · [PR #80](https://github.com/autoalexai-sketch/bruclean-service/pull/80) [План](https://github.com/autoalexai-sketch/bruclean-service/blob/main/content/stage-4f-execution-plan.md)
+**Full GEO Benchmark — сбор завершён по AI-Exchange, QC и приёмка ожидаются.** Поправка A1 сократила план до 90 ячеек. В журнале указаны ChatGPT Search 30/30, Gemini 29/30 и отдельный пострелизный блок Google AI Overviews Q03–Q30. Сохранять отдельные версии production и не объединять блоки до проверки T-017. [Протокол и поправка A1](https://github.com/autoalexai-sketch/bruclean-service/blob/main/content/geo-benchmark-operational-protocol.md) · [AI-Task-Queue](AI%E2%80%90Task%E2%80%90Queue)
+
+**Исторический статус до начала сбора:** **Full Benchmark — APPROVED WITH CORRECTIONS / NOT STARTED** (методическое ревью ChatGPT, 12.12.2026). Утверждён протокол v1.1. Расписание: 150 ячеек в двух окнах по 75 (Q01–Q15, Q16–Q30), порядок платформ циклически сдвигается. Ждём согласования окон и аккаунта для Copilot. [Протокол v1.1](https://github.com/autoalexai-sketch/bruclean-service/blob/main/content/geo-benchmark-operational-protocol.md) · [Расписание](https://github.com/autoalexai-sketch/bruclean-service/blob/main/content/geo-benchmark-schedule-v1.csv) · [PR #80](https://github.com/autoalexai-sketch/bruclean-service/pull/80) [План](https://github.com/autoalexai-sketch/bruclean-service/blob/main/content/stage-4f-execution-plan.md)
 
 **Google Maps / Local SEO — WAITING FOR GOOGLE SUPPORT** по контрольной точке владельца. Направление ведётся параллельно. [Roadmap #68](https://github.com/autoalexai-sketch/bruclean-service/issues/68)
 
@@ -57,7 +59,7 @@ Microsoft Copilot ×3 — **отклонено (решение ChatGPT, вари
 Пять уточнений для методики v1.1 — предложение, ждёт решения. Методика v1 задним числом не меняется. Полный benchmark — NOT STARTED. [Протокол](https://github.com/autoalexai-sketch/bruclean-service/blob/main/content/geo-benchmark-operational-protocol.md)
 
 
-## Full baseline v1 — IN PROGRESS (12.12.2026, вечер)
+## Историческая запись — Full baseline v1, окно 1 (12.12.2026, вечер)
 
 - Окно 1 (Q01–Q15) стартовало ~19:40 UTC, прод `1b736b6`.
 - **Поправка A1 (решение владельца):** Perplexity исключён (без входа блок после 3 запросов); Google AI Overviews — отдельный блок 13.12 утром (CAPTCHA после 3 запросов, CAPTCHA не решаем).

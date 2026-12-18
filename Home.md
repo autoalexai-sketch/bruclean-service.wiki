@@ -4,7 +4,7 @@ Wiki хранит краткие решения, текущие статусы �
 
 ## Текущая работа
 
-**GEO Pilot (4F.2) — COMPLETED WITH LIMITATIONS** (12.12.2026): 12 принятых наблюдений на 4 платформах из 5. Полный benchmark — NOT STARTED. 4F.3 и 4F.4 — предварительное исследование COMPLETED (12.12.2026). 4F.5 — PENDING, Stage 5 — PREPARATION ONLY (предварительный backlog). Google Business Profile — WAITING FOR GOOGLE SUPPORT. Stage 9 — PAUSED. [GEO Benchmark](GEO-Benchmark)
+**GEO Pilot (4F.2) — COMPLETED WITH LIMITATIONS** (12.12.2026): 12 принятых наблюдений на 4 платформах из 5. Full GEO Benchmark — сбор завершён по журналу, QC и приёмка ожидаются (T-017). 4F.3 и 4F.4 — предварительное исследование COMPLETED (12.12.2026). 4F.5 — PENDING, Stage 5 — PREPARATION ONLY (предварительный backlog). Google Business Profile — WAITING FOR GOOGLE SUPPORT. Stage 9 — PAUSED. [GEO Benchmark](GEO-Benchmark)
 
 **Google Maps и Local SEO — WAITING FOR GOOGLE SUPPORT.** Статус сообщил владелец. [Roadmap #68](https://github.com/autoalexai-sketch/bruclean-service/issues/68)
 
@@ -25,3 +25,5 @@ Wiki хранит краткие решения, текущие статусы �
 | [Historical Documentation Audit](Historical-Documentation-Audit) | Проверяемая история проекта, восстановленные решения и оставшиеся пробелы. |
 | [Wiki Maintenance](Wiki-Maintenance) | Обязательное обновление Wiki при закрытии этапа. |
 | [[Digital Independence — Audit & Recovery Plan 2027]] | Исторический срез Stage 9 и план восстановления. |
+
+[AI-Task-Queue](AI%E2%80%90Task%E2%80%90Queue) · [AI-Exchange](AI%E2%80%90Exchange)

@@ -1,7 +1,7 @@
 # AI-Task-Queue — состояние и очередь задач
 
-Протокол: **Autonomous AI Collaboration Protocol v1.0** + поправки владельца 13.12 (`content/collaboration-protocol.md`, PR #86). Журнал обмена: [[AI-Exchange]].
-Статусы: READY · IN_PROGRESS · REVIEW · APPROVED · IMPLEMENTING · PUBLISHED · VERIFIED · COMPLETED · BLOCKED. Историю не перезаписываем: статус меняем, старое значение — в колонке «История».
+Протокол: **Autonomous AI Collaboration Protocol v1.0** + поправки владельца 13.12 (`content/collaboration-protocol.md`, PR #86). Журнал обмена: [AI-Exchange](AI%E2%80%90Exchange).
+Статусы: READY · IN_PROGRESS · REVIEW · APPROVED · IMPLEMENTING · PUBLISHED · VERIFIED · COMPLETED · BLOCKED · PAUSED. EVIDENCED фиксирует подтверждение отдельного действия. Историю не перезаписываем: статус меняем, старое значение — в колонке «История».
 
 ## CURRENT-STATE (18.12.2026 15:58 UTC)
 
@@ -10,7 +10,8 @@
 - Production: T-018, PR #94, merge `75f47022ceb3484aaaabc4d9e61c38ceb64d8f64`; [Pages deployment](https://github.com/autoalexai-sketch/bruclean-service/actions/runs/49584403287) completed/success, найден по полному SHA (18.12). Предыдущий smoke трех страниц HTTP 200 и FAQ подтвержден; независимая приемка открыта. Предыдущий production `bc9cc57`: GA4 выключен (#91), фасады #92 + follow-up #93 опубликованы.
 - GA4 (T-010): PAUSED. Новая версия — consent v3, без UTM/hash, изолированный тест; включение только после независимого ревью и разрешения владельца.
 - Bing (T-009): 8 URL отправлены вручную (EVIDENCED, это не индексация). IndexNow не активирован.
-- GEO Benchmark: сбор завершён (ACCEPTANCE PENDING).
+- GEO Pilot: COMPLETED WITH LIMITATIONS — принято 12 наблюдений на четырёх платформах. [#71](https://github.com/autoalexai-sketch/bruclean-service/pull/71)
+- Full GEO Benchmark: сбор завершён по журналу, кодирование и QC остаются открытыми (T-017). Google AIO после релиза ведётся отдельным блоком.
 - Метрики базы: GSC 33 клика / 4,5 тыс. показов / CTR 0,7 % (23.09–11.12); GSC AI-отчёт 268 показов / CTR 2,2 %; Bing 0/0, Copilot 0 цитирований.
 
 ## TASK-QUEUE
@@ -25,7 +26,7 @@
 | T-006 | P1 | Видео без неподтверждённых цифр (PR #36) | Claude | VERIFIED | T-002 | #36 → 69a8b38, smoke OK | — |
 | T-007 | P1 | Фото Bieżanów-Prokocim → слайдер (PR #35 переделать) | Claude | PUBLISHED | — | PR #88, CI зелёный | — (main c59dfa0, слайдер 13) |
 | T-008 | P1 | Индексация: Search Console (sitemap, запрос индексации ключевых страниц) | Claude | COMPLETED | T-004…T-006 | GSC: запрос индексации /, rynny, elewacje, dachy | — |
-| T-009 | P1 | Bing Webmaster Tools + IndexNow | Claude | PUBLISHED | — | 13.12: 8 URL отправлены вручную (URL Submission, квота 92/100); sitemap Success 57 URL; Bing AI Performance с 11.12: 0 цитирований (база) | IndexNow — по плану content/indexnow-implementation-plan.md, отдельно |
+| T-009 | P1 | Bing Webmaster Tools: ручная отправка URL | Claude | EVIDENCED | — | 13.12: 8 URL отправлены вручную, sitemap Success, 57 URL. Факт индексации не установлен. | IndexNow — отдельная работа, NOT STARTED, ожидает согласования |
 | T-010 | P0 | GA4 G-51PNVH2740 через согласие + события | Claude | PAUSED | T-002 | #90 откатан #91 (f80e081): в production 0 gtag; дефект UTM/hash + отложенные отправки после отзыва (ChatGPT/Scout) | новый PR после согласования объёма с ChatGPT и независимого сетевого теста |
 | T-011 | P2 | Контент по пробелам замера (Q01–Q15) | ChatGPT → Claude | PUBLISHED | T-002 | PR #87 | — |
 | T-012 | P1 | Google Sites luxeclean-pl: убрать связку с bruclean.pl, e-mail, ссылки webwave.dev | Claude (по поручению владельца) | VERIFIED | — | Главная переписана (визитка, ссылки на услуги, tel:, соцсети BruClean), O nas/Cennik/FAQ удалены (404), опубликовано 13.12 | — |
@@ -39,6 +40,8 @@
 | T-020 | P0 | Продвижение полного портфеля в разрешённых каналах | Bzik | READY | утвержденный план и правила площадок | [inbox](https://github.com/autoalexai-sketch/bruclean-service/tree/bzik-marketing/marketing/bzik/inbox) | реальные публикации, публичные запросы и ссылки; без платных/несогласованных рассылок |
 | T-021 | P0 | Подтвердить реальную доставку теста формы и входящий звонок | ChatGPT + владелец | IN_PROGRESS (форма VERIFIED) | тест 18.12 | интерфейс подтвердил отправку, владелец подтвердил получение | входящий звонок с другого номера; не повторять форму |
 | T-022 | P0 | AIDT Commercial Sprint: квалификация запросов, оферты, единая отчетность и передача | ChatGPT | READY | T-019–T-021 + ежедневный мониторинг | критерии и роли в разделе Commercial Sprint | первый контроль 19.12, итог 21.12; фактические обращения отдельно от тестов |
+
+**Сверка 18.12.2026:** T-009 разделён по фактическим результатам. Ручная отправка зафиксирована, IndexNow ожидает решения. Пилот и полный GEO Benchmark разведены по состояниям. T-018 — PUBLISHED; независимая приёмка открыта.
 
 **История 18.12 16:10 UTC:** T-022 добавлен по поручению владельца; рабочие ориентиры и границы полномочий зафиксированы, подтверждения участников ожидаются.
 
