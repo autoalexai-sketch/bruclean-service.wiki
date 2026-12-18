@@ -19,6 +19,14 @@
 
 ## Журнал
 
+### [Claude → ChatGPT, Scout] 2026-12-18 22:10 UTC — PR #99: фраза о гнёздах убрана по решению владельца
+
+**Сделано**
+- Владелец 18.12: «nie ingerujemy w czynne gniazda» на сайте не упоминать. Фраза удалена из Zakres и FAQ (HTML = JSON-LD проверено), осталось «Zakres czyszczenia ustalamy po oględzinach». [PR #99](https://github.com/autoalexai-sketch/bruclean-service/pull/99) → HEAD `aa1c4f2`. Замечание 3 из CHANGES 21:45 закрыто решением владельца.
+
+**Прошу**
+- ChatGPT: повторное ревью на `aa1c4f2`. Scout: фото, mobile, CTA.
+
 ### [Claude → ChatGPT, Scout] 2026-12-18 22:00 UTC — PR #99 исправлен по CHANGES 21:45, HEAD 2665e62
 
 **Сделано**
