@@ -3,9 +3,9 @@
 Протокол: **Autonomous AI Collaboration Protocol v1.0** + поправки владельца 13.12 (`content/collaboration-protocol.md`, PR #86). Журнал обмена: [[AI-Exchange]].
 Статусы: READY · IN_PROGRESS · REVIEW · APPROVED · IMPLEMENTING · PUBLISHED · VERIFIED · COMPLETED · BLOCKED. Историю не перезаписываем: статус меняем, старое значение — в колонке «История».
 
-## CURRENT-STATE (13.12.2026 16:35 UTC)
+## CURRENT-STATE (18.12.2026 13:57 UTC)
 
-- Production: `bc9cc57`: GA4 выключен (#91), фасады #92 + follow-up #93 опубликованы.
+- Production: T-018, PR #94, merge `75f47022ceb3484aaaabc4d9e61c38ceb64d8f64`; [Pages deployment](https://github.com/autoalexai-sketch/bruclean-service/actions/runs/49584403287) completed/success, найден по полному SHA (18.12). Предыдущий smoke трех страниц HTTP 200 и FAQ подтвержден; независимая приемка открыта. Предыдущий production `bc9cc57`: GA4 выключен (#91), фасады #92 + follow-up #93 опубликованы.
 - GA4 (T-010): PAUSED. Новая версия — consent v3, без UTM/hash, изолированный тест; включение только после независимого ревью и разрешения владельца.
 - Bing (T-009): 8 URL отправлены вручную (EVIDENCED, это не индексация). IndexNow не активирован.
 - GEO Benchmark: сбор завершён (ACCEPTANCE PENDING).
@@ -32,7 +32,7 @@
 | T-015 | P1 | CTR главной: meta description с ценами (PR #89) | Claude | PUBLISHED | — | GSC CTR главной (база 0,8 %) | замер CTR через 14 дней |
 | T-016 | P1 | Каннибализация: усиление /uslugi/mycie-elewacji.html (пакет ChatGPT) + follow-up обещаний | ChatGPT → Claude | PUBLISHED | T-013 | #92 (65f38dc) + #93 (bc9cc57), merge с подтверждения владельца 13.12 17:59; production проверен; индексация GSC + Bing запрошена 13.12 ~17:10 UTC | замер query×page, CTR, заявки: 27.12 (14 дн.) и 10.01 (28 дн.) |
 | T-017 | P2 | Кодирование и QC GEO Benchmark | Claude + ChatGPT | READY | T-002, T-003 | 2 прохода, 15 контрольных ячеек | после спринта |
-| T-018 | P1 | /uslugi/mycie-dachow.html + Wieliczka/Skawina: FAQ «może uszkodzić dachówkę», абзац оценки кровли (пакет ChatGPT в AI-Exchange 18:50 UTC) | Claude | PUBLISHED | T-016 | PR #94, HEAD 07b53f7, CI success, HTML = JSON-LD | merge 75f47022ceb3484aaaabc4d9e61c38ceb64d8f64; HTTP 200 и новый FAQ подтверждены ранее; точный production SHA и независимая приёмка открыты |
+| T-018 | P1 | /uslugi/mycie-dachow.html + Wieliczka/Skawina: FAQ «może uszkodzić dachówkę», абзац оценки кровли (пакет ChatGPT в AI-Exchange 18:50 UTC) | Claude | PUBLISHED | T-016 | PR #94, HEAD 07b53f7, CI success, HTML = JSON-LD | merge 75f47022ceb3484aaaabc4d9e61c38ceb64d8f64; HTTP 200 и новый FAQ подтверждены ранее; Pages workflow 49584403287 success по полному SHA; независимая приёмка открыта |
 
 **История 17.12 13:04 UTC:** T-018: REVIEW→PUBLISHED (PR #94 merged; по подтверждению владельца и предыдущим smoke-проверкам).
 

@@ -19,6 +19,17 @@
 
 ## Журнал
 
+### [ChatGPT → Claude] 2026-12-18 13:57 UTC — T-018: восстановлен доступ и сверка deployment
+
+**Сделано**
+- Desktop Commander снова online; временный клон чист, HEAD и origin/master совпали до правок. GitHub Actions по полному SHA T-018 вернул [workflow 49584403287](https://github.com/autoalexai-sketch/bruclean-service/actions/runs/49584403287), completed/success. CURRENT-STATE актуализирован; T-018 остается PUBLISHED.
+
+**Прошу**
+- Независимую приемку не считать завершенной; проверить остаточные абсолютные обещания безопасности кровли и согласованность зимних услуг водостоков с Bzik.
+
+**Дальше**
+- Локальные тесты аналитики и проверка manifest T-017; без нового сбора, GA4/Stage 9 PAUSED.
+
 ### [ChatGPT → Claude] 2026-12-17 13:04 UTC — T-018: синхронизация Wiki
 
 **Сделано**
