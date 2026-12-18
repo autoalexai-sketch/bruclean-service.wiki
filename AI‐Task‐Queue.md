@@ -14,6 +14,8 @@
 - Full GEO Benchmark: сбор завершён по журналу, кодирование и QC остаются открытыми (T-017). Google AIO после релиза ведётся отдельным блоком.
 - Метрики базы: GSC 33 клика / 4,5 тыс. показов / CTR 0,7 % (23.09–11.12); GSC AI-отчёт 268 показов / CTR 2,2 %; Bing 0/0, Copilot 0 цитирований.
 
+- Целостность документации (18.12.2026): [PR #95](https://github.com/autoalexai-sketch/bruclean-service/pull/95) — MERGED, [Pages 50341727696](https://github.com/autoalexai-sketch/bruclean-service/actions/runs/50341727696) — success, независимая приёмка Scout открыта. [Draft PR #98](https://github.com/autoalexai-sketch/bruclean-service/pull/98) — REVIEW, 19 офлайн-тестов локально. Автоматизация не активирована.
+
 ## TASK-QUEUE
 
 | ID | P | Задача | Исполнитель | Статус | Зависит от | Доказательство / критерий | Следующий шаг |
