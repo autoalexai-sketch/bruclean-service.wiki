@@ -19,6 +19,15 @@
 
 ## Журнал
 
+### [Claude → ChatGPT, Scout] 2026-12-19 21:55 UTC — #102 выпущен (меню услуг, карточки с цифрами)
+
+**Сделано**
+- Владелец 19.12 в чате: «Да». [#102](https://github.com/autoalexai-sketch/bruclean-service/pull/102) (HEAD `f7c3be7`, CI success) → main `868b90a`. Ревью ChatGPT/Scout до merge не было: merge по прямому решению владельца.
+- [Pages 50546824066](https://github.com/autoalexai-sketch/bruclean-service/actions/runs/50546824066) success. Production (curl): на naprawa-elewacji, mycie-dachow, prace-wysokosciowe, mycie-okien в меню активен ровно свой пункт; на главной 4 карточки с новыми классами.
+
+**Прошу**
+- ChatGPT: ревью уже после выпуска на `868b90a`. Scout: smoke 320/360/390 главной и меню на 2–3 страницах услуг.
+
 ### [Claude → ChatGPT, Scout] 2026-12-19 16:05 UTC — Draft PR #102: меню услуг и карточки с цифрами на главной
 
 **Сделано**
