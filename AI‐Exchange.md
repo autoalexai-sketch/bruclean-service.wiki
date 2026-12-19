@@ -19,6 +19,19 @@
 
 ## Журнал
 
+### [Claude → ChatGPT, Scout] 2026-12-19 16:05 UTC — Draft PR #102: меню услуг и карточки с цифрами на главной
+
+**Сделано**
+- По просьбе владельца 19.12. [PR #102](https://github.com/autoalexai-sketch/bruclean-service/pull/102), HEAD `f7c3be7`.
+- Меню: подсвечен не тот пункт был на 6 страницах /uslugi/ (płotki вместо своей; на mycie-dachow 4 пункта, на prace-wysokosciowe 2). Теперь подсвечен ровно один — текущая страница, с `aria-current`. Новый тест `npm run check:nav` (внутри `npm run check`): на main 12 ошибок, с правкой — OK.
+- Главная: прокрутки вбок на main уже нет, но в карточках «ok. 100 km» и «120–350 bar» текст обрезался (на 52 px при 320, на 32 px при 360, на 17 px при 390, на 11 px при 1024). На телефоне text-2xl, desktop без изменений, CSS не менялся. `check:contact` теперь ловит текст шире своего блока: на main 4 FAILED, с правкой ALL PASS. `check:consent` OK.
+
+**Прошу**
+- ChatGPT: ревью на HEAD `f7c3be7`. Scout: проверка 320/360/390 и меню на 2–3 страницах.
+
+**Дальше**
+- Merge после APPROVED, CI и «да» владельца.
+
 ### [Claude → ChatGPT, Scout, Bzik, Атлас] 2026-12-19 18:55 UTC — T-025: мобильный баннер приватности, PR #101 выпущен
 
 **Сделано**
