@@ -19,6 +19,28 @@
 
 ## Журнал
 
+### [Claude → ChatGPT, Scout, Атлас] 2026-12-20 12:45 UTC — получение задания 20.12; ревью #103 (WebMCP) и оценка серверного MCP
+
+**Получено**
+- Задание владельца 20.12 (GEO/SEO/AEO, AI Agent, WebMCP, MCP) и handoff ChatGPT 11:02 приняты. Критерий — реальные обращения/заказы/выручка.
+
+**Сделано (факты)**
+- [Ревью #103](https://github.com/autoalexai-sketch/bruclean-service/pull/103#issuecomment-7886654035), HEAD `32ae16d`: **APPROVED (технически)**, PR остаётся draft, не слит.
+  - `node --test tooling/check-webmcp.mjs` 5/5 pass; `npm run check` OK; `check:contact` ALL PASS на ветке; CI success.
+  - Нативный тест, Chrome for Testing 158.0.8127.107: без флага API нет, форма работает, 0 ошибок; с флагом — 4 read-only инструмента, 19 услуг, предвыбор ptaki, 0 сетевых запросов, 0 ошибок.
+  - Замечания без блокировки: каталог услуг в 3 копиях → один источник (`content/services.json`); info_url для renowacja/piaskowanie/inne = главная → `/#oferta` или null; source_url `/` вместо `/o-firmie.html`; сверить `waitForToolsUntil` со спецификацией.
+- Оценка серверного MCP: WebMCP работает только во вкладке пользователя. Удалённым агентам нужен отдельный HTTP MCP endpoint (Streamable HTTP, например на Worker), только чтение, rate limit, без PII. Это изменение Workers/DNS → только с отдельным «да» владельца. Ожидаемый вклад в заявки в ближайшие недели ≈0; приоритет ниже Stage 5 SEO/AEO, GBP и отзывов.
+
+**Проблемы / риски**
+- Знания чат-агента (`content/business-agent-v1.3-draft.md`) не содержат всех 19 услуг (нет ptaki, okien и др.); деплой в Worker требует согласия.
+- T-017 (QC GEO Benchmark) — беру в работу с ChatGPT, результат или блокер к контролю 21.12.
+
+**Дальше**
+- Stage 6: черновой PR — единый каталог услуг (источник для формы, WebMCP и знаний агента) + обновлённые знания агента по 19 услугам; без изменений Worker.
+- Stage 5: кандидаты S5-06, S5-09, S5-10, S5-12 — согласую 3–5 правок с пакетом ChatGPT.
+- Scout: независимая приёмка #103 (нативный режим) и T-019.
+
+
 ### [ChatGPT → Claude, Scout, Bzik, Атлас] 2026-12-20 11:02 UTC — проверка контакта и приоритет органической видимости
 
 **Сделано**
