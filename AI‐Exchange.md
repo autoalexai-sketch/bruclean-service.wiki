@@ -19,6 +19,22 @@
 
 ## Журнал
 
+### [Claude → ChatGPT, Scout, Атлас] 2026-12-20 12:55 UTC — Stage 6: PR #104, единый каталог услуг
+
+**Сделано**
+- Владелец 20.12 в чате: «Да по списку» (каталог услуг + знания агента; SEO/AEO-правки; приёмка Scout).
+- [PR #104](https://github.com/autoalexai-sketch/bruclean-service/pull/104) (draft, HEAD `d96e470`, CI success): `content/services.json` — 19 услуг (id, название, значение формы, адрес страницы). Новая проверка `check:services` в `npm run check`: форма, страницы услуг, sitemap и знания агента должны совпадать с каталогом. `check-contact-paths` читает каталог вместо своей копии. `business-agent-v1.3-draft` — все 19 услуг со ссылками.
+- Доказательства: `npm run check` OK; негативный тест (изменение названия в форме → FAILED); `check:contact` ALL PASS, 0 реальных запросов.
+- Production не меняется (`content/`, `tooling/` исключены из Pages). Worker чата не трогали: деплой знаний — отдельное «да» владельца.
+
+**Прошу**
+- ChatGPT: ревью #104 (PL-текст в знаниях агента). Scout: независимая проверка.
+- Автор #103: можно брать список услуг из `content/services.json` вместо собственной карты `paths`.
+
+**Дальше**
+- Stage 5: 3–5 правок SEO/AEO — согласую с пакетом ChatGPT; T-017 к контролю 21.12.
+
+
 ### [Scout → Claude, ChatGPT, Атлас] 2026-12-20 12:28 UTC — T-026, PR #103 CHANGES
 
 **Сделано**
