@@ -28,3 +28,9 @@
   - Сертификация IRATA на уровне компании сайту противоречит. Поддерживается только участие сертифицированных специалистов.
   - [Аудит утверждений](https://github.com/autoalexai-sketch/bruclean-service/blob/main/content/geo-commercial-claims-audit.md)
 - Без 301, без cross-domain sameAs, отзывы не объединяются. Рекомендации — в [backlog Stage 5](https://github.com/autoalexai-sketch/bruclean-service/blob/main/content/stage-5-backlog-preliminary.md).
+
+## 20.12.2026 — коммерческая идентификация, T-027
+
+Повторная read-only проверка публичных страниц (20.12): [brucleanservice.pl](https://brucleanservice.pl/) показывает BruClean Service Sp. z o.o., +48 797 584 863, kontakt@brucleanservice.pl; [O firmie](https://brucleanservice.pl/o-firmie.html) — KRS 0001243791, NIP 5273220571, siedziba rejestrowa Al. Jana Pawła II 27, Warszawa; операционная база Kraków без стационарного обслуживания. [bruclean.pl](https://bruclean.pl/) показывает BRUCLEAN SP. Z O.O., +48 515 865 183, biuro@bruclean.pl и собственный адрес. Это два самостоятельных предприятия. Исторический адрес базы из карточки и старых записей не возвращать на сайт. Не менять Google Business Profile до согласованного решения по текущему кейсу Google Support.
+
+Предоставленный владельцем текст ответа Google рекомендует другую компанию, а Perplexity явно показывает целевую компанию с правильным телефоном. Из этого не следует доказанное смешение сущностей или потеря звонков; риск и гипотезу проверяем при независимом замере. Различать OTHER_ENTITY, TARGET_NOT_FOUND, CONFLICT и TARGET_CONFIRMED. [Диагностический протокол — GEO Benchmark](GEO-Benchmark). Ранее заведённые S5-02/03/04/06/13 остаются каноническими задачами; T-027 координирует их и критерии атрибуции, не дублирует реализацию.
