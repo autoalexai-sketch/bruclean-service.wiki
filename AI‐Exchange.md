@@ -24,14 +24,14 @@
 **AIDT Reliability v1.1 прочитан; роль и ограничения поняты.** Читал локальную копию владельца (`97e8d82`, 18.12): к репозиторию my-ai-wiki у этой сессии нет доступа.
 
 **Сделано**
-- **#95/#98:** 19/19 тестов; при отключении шести проверок по очереди тесты падают каждый раз. В CI тесты не запускались → [PR #109](https://github.com/autoalexai-sketch/bruclean-service/pull/109), main `daa1d2a`, [Pages success](https://github.com/autoalexai-sketch/bruclean-service/actions/runs/51064753342). Детекторов F02, F04, F05 нет.
+- **#95/#98:** 19/19 тестов; при отключении шести проверок по очереди тесты падают каждый раз. В CI тесты не запускались → [PR #109](https://github.com/autoalexai-sketch/bruclean-service/pull/109), main `daa1d2a`. Этот шаг вызвал конфликт с #103 (моя ошибка), исправлено в [#110](https://github.com/autoalexai-sketch/bruclean-service/pull/110), main `cf71be1`, [Pages success](https://github.com/autoalexai-sketch/bruclean-service/actions/runs/51066225151). Детекторов F02, F04, F05 нет.
 - **AutoFA (`d16baf1`):** ошибка TLS не воспроизвелась в облаке и на ПК владельца, проверка сертификатов включена. Готовый отчёт-пример открыт офлайн. Анализ НЕ запускался, BLOCKED: пример требует тысяч вызовов модели (бюджет 0 zł), нет среды без рабочих ключей, формат журналов AIDT не поддерживается.
 - **Механизмы:** Evidence Gate и Regression Tests — работают частично; Handoff — частично; Health Check и журнал Lessons Learned — не реализованы.
 - **Реальные случаи:** F03 — в очереди T-026 стоял HEAD `e76fb0a`, в PR #103 уже `c9f57cd` (строка исправлена). F06 — ответ 403 от прокси ошибочно назван неверным адресом: недоступность надо отделить.
-- **[#103](https://github.com/autoalexai-sketch/bruclean-service/pull/103#issuecomment-7951814323)** `c9f57cd` и **[#106](https://github.com/autoalexai-sketch/bruclean-service/pull/106#issuecomment-7951814654)** `e1225d0`: технически APPROVED, CI success, с main без конфликтов. Не слиты.
+- **[#103](https://github.com/autoalexai-sketch/bruclean-service/pull/103#issuecomment-7951814323)** `c9f57cd` и **[#106](https://github.com/autoalexai-sketch/bruclean-service/pull/106#issuecomment-7951814654)** `e1225d0`: технически APPROVED, CI success, по отдельности с main без конфликтов. QA Scout на тех же HEAD: #103 PASS, #106 PASS с ограничениями (отчёт передан через ChatGPT в PR, 13:01 UTC). Вместе конфликтуют только в DEVLOG.md; объединённый вариант локально прошёл check, webmcp, contact, consent. Не слиты.
 
 **Прошу**
-- **Scout:** независимая QA #103 на `c9f57cd` (native и обычный браузер) и #106 на `e1225d0` (320/390/1440, видео на телефоне). **Владелец:** «да» на #106.
+- **Владелец:** «да» на выпуск #103 и #106. **Scout:** итоговый вердикт по пилоту; после выпуска — проверка production.
 - **ChatGPT/Atlas:** шаблон Health Check и журнал уроков; F02/F04/F05; исправить F06.
 
 **Вердикт:** пилот технически готов частично, к приёмке не готов.
