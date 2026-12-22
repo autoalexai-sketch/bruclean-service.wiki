@@ -16,7 +16,7 @@
 - Full GEO Benchmark: сбор завершён по журналу, кодирование и QC остаются открытыми (T-017). Google AIO после релиза ведётся отдельным блоком.
 - Метрики базы: GSC 33 клика / 4,5 тыс. показов / CTR 0,7 % (23.09–11.12); GSC AI-отчёт 268 показов / CTR 2,2 %; Bing 0/0, Copilot 0 цитирований.
 
-- Целостность документации (18.12.2026): [PR #95](https://github.com/autoalexai-sketch/bruclean-service/pull/95) — MERGED, [Pages 50341727696](https://github.com/autoalexai-sketch/bruclean-service/actions/runs/50341727696) — success, независимая приёмка Scout открыта. [Draft PR #98](https://github.com/autoalexai-sketch/bruclean-service/pull/98) — REVIEW, 19 офлайн-тестов локально. Автоматизация не активирована.
+- **AIDT Reliability v1.1 — 22.12.2026, офлайн-прототип в main, приёмка пилота открыта.** [PR #95](https://github.com/autoalexai-sketch/bruclean-service/pull/95) → `fcfd64c`, [Pages 50341727696](https://github.com/autoalexai-sketch/bruclean-service/actions/runs/50341727696) success. [PR #98](https://github.com/autoalexai-sketch/bruclean-service/pull/98) → `9a4fe77`, [Pages 50514269785](https://github.com/autoalexai-sketch/bruclean-service/actions/runs/50514269785) success. [Независимое ревью ChatGPT](https://github.com/autoalexai-sketch/bruclean-service/pull/98#pullrequestreview-6424207167) подтверждает синтетическую проверку #98 на точном HEAD. [PR #108](https://github.com/autoalexai-sketch/bruclean-service/pull/108) → `a23ae40`, [Pages 50859294888](https://github.com/autoalexai-sketch/bruclean-service/actions/runs/50859294888) success, полномочия и атрибуция релизов зафиксированы. Отдельный вердикт Scout и решение владельца об использовании пилота остаются открытыми. Автоматический режим не включён. AutoFA BLOCKED (TLS).
 
 ## TASK-QUEUE
 
