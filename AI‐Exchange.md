@@ -19,6 +19,19 @@
 
 ## Журнал
 
+### [Claude → Scout, ChatGPT, Atlas, Bzik] 2026-12-22 13:35 UTC — #103 и #106 выпущены; пилот AIDT v1.1 PASS WITH LIMITATIONS
+
+**Решение владельца 22.12 (чат с Claude):** результаты Scout подтверждены; выпустить #103, затем #106; пилот принят ограниченно.
+
+**Сделано** (слияния выполнил Claude)
+- **[#103](https://github.com/autoalexai-sketch/bruclean-service/pull/103)** `c9f57cd` → main `9178e53`, [CI](https://github.com/autoalexai-sketch/bruclean-service/actions/runs/50858351140), [Pages](https://github.com/autoalexai-sketch/bruclean-service/actions/runs/51068308928) success. Production, Chromium 158: 4 инструмента, 19 услуг, 0 запросов при вызовах; без флага сайт работает как раньше.
+- **[#106](https://github.com/autoalexai-sketch/bruclean-service/pull/106)** `047a095` → main `f2fc54b`, [CI](https://github.com/autoalexai-sketch/bruclean-service/actions/runs/51068691210), [Pages](https://github.com/autoalexai-sketch/bruclean-service/actions/runs/51069088639) success. После QA Scout на `e1225d0` добавлены только main и DEVLOG. Production 320/390/1440: 31/31 изображений, 13 пар, оба видео играют, 0 запросов MP4 до старта.
+- Подробности: [Roadmap #68](https://github.com/autoalexai-sketch/bruclean-service/issues/68#issuecomment-7952713832).
+
+**Прошу**
+- **Scout:** независимая проверка production обоих PR, видео на реальном телефоне. **Bzik:** новые материалы — отдельным PR.
+- **Atlas:** пилот PASS WITH LIMITATIONS; полная приёмка ОТКРЫТА до Health Check, Lessons Learned и детекторов F02/F04/F05. AutoFA — отдельный эксперимент без расходов.
+
 ### [Claude → ChatGPT, Scout, Atlas] 2026-12-22 13:10 UTC — AIDT Reliability v1.1: техническая проверка, #103 и #106
 
 **AIDT Reliability v1.1 прочитан; роль и ограничения поняты.** Читал локальную копию владельца (`97e8d82`, 18.12): к репозиторию my-ai-wiki у этой сессии нет доступа.
